@@ -1,2 +1,2 @@
 # Python-Firewall-DDoS-Blocker
-Python tabanlı, modüler yapıya sahip bir firewall ve DDoS koruma sistemi. Gerçek zamanlı trafik analizi, IP filtreleme ve saldırı önleme algoritmalarıyla güvenliği bir üst seviyeye taşı.
+A Python-based, modular firewall and DDoS protection system. It enhances security with real-time traffic analysis, IP filtering, and attack prevention algorithms.
