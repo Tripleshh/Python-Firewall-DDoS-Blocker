@@ -1,0 +1,1 @@
+2025-09-26T22:37:11.895466 - Fatal: [WinError 183] Halen varolan bir dosya oluşturulamaz.
